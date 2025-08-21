@@ -3,7 +3,7 @@ Welcome to the my-article wiki!
 
 In today’s digital-first world, digital marketing is no longer optional it’s essential. Whether you are a student planning your career or an entrepreneur growing your business, having strong digital marketing skills can make all the difference.
 ## 1. Career Growth for Students
-![alt]("C:\Users\DELL\Downloads\9caeb8f1-ee02-4ee0-8cb8-90cbe485b154.png")[/alt]
+![alt]("https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.1800flowers.com%2Farticles%2Fflower-facts%2Fmost-beautiful-flowers&psig=AOvVaw2jYQiUeHdfbWPSSUdy2qTW&ust=1755850302587000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCLjA85-6m48DFQAAAAAdAAAAABAJ")
 Students often search for a digital marketing training  to gain practical skills that are in high demand. Unlike traditional degrees, a digital marketing course online or at a reputed digital marketing institute provides hands-on knowledge in SEO, Google Ads, social media marketing, and content creation. These skills not only open doors to internships and jobs but also create opportunities for freelancing and entrepreneurship.
 ## 2. Business Growth for Entrepreneurs
 For entrepreneurs, learning digital marketing is the smartest investment. Instead of depending only on agencies, business owners can apply strategies like local SEO, search engine marketing (SEM), and social media campaigns to grow their brand. Enrolling in the best digital marketing institute near me helps entrepreneurs understand how to attract customers, reduce costs, and compete with larger companies in their industry.
